@@ -32,6 +32,7 @@ class _CoffeeOrderPageState extends State<CoffeeOrderPage> {
     'Tea',
     'Juice',
     'Water',
+    'Hot Chocolate',
   ];
 
   @override
